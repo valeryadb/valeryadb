@@ -28,7 +28,7 @@
 <h2 align="center">CONTATO</h2>
 
 <div align="center">
-  <a href="https://portfolio-valerya-umber.vercel.app/" alt="Portfólio"/></a>
+  <a href="https://portfolio-valerya-umber.vercel.app/"><img src="https://img.shields.io/badge/Portfólio-1d1d1b?style=for-the-badge&logo=vercel&logoColor=e3e1dc" alt="Portfólio"/></a>
   <a href="mailto:valeryadev@gmail.com"><img src="https://img.shields.io/badge/E--mail-1d1d1b?style=for-the-badge&logo=gmail&logoColor=e3e1dc" alt="E-mail"/></a>
   <a href="https://www.linkedin.com/in/val%C3%A9rya-dias/"><img src="https://img.shields.io/badge/LinkedIn-1d1d1b?style=for-the-badge&logo=linkedin&logoColor=e3e1dc" alt="LinkedIn"/></a>
 </div>
